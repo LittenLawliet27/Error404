@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Roblox</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23E74C3C'/></svg>">
+</head>
+<body>
+    <div class="container">
+        <!-- Roblox-style header -->
+        <div class="header">
+            <div class="logo">ROBLOX</div>
+            <div class="nav-breadcrumb">Home / Error</div>
+        </div>
+
+        <!-- Main 404 content -->
+        <div class="error-section">
+            <div class="error-code">404</div>
+            <h1>Page Not Found</h1>
+            <p class="error-message">The page you're looking for doesn't exist.</p>
+            
+            <!-- Roblox-style button -->
+            <button class="btn-primary" onclick="goHome()">Back to Home</button>
+        </div>
+
+        <!-- Hidden ARG layer - initially hidden -->
+        <div class="glitch-overlay" id="glitchOverlay"></div>
+        
+        <!-- Easter egg trigger area -->
+        <div class="secret-zone" id="secretZone"></div>
+
+        <!-- Hidden clue container -->
+        <div class="hidden-content" id="hiddenContent">
+            <div class="case-file">
+                <div class="file-header">
+                    <span class="file-label">CASE FILE</span>
+                    <span class="file-date" id="fileDate"></span>
+                </div>
+                <div class="file-content">
+                    <h2>Missing Person Alert</h2>
+                    <div class="case-details">
+                        <div class="detail-row">
+                            <span class="label">Name:</span>
+                            <span class="value">Alex Chen</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Age:</span>
+                            <span class="value">17</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Last Seen:</span>
+                            <span class="value">August 15, 2026 - 11:47 PM</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Last Location:</span>
+                            <span class="value">Unknown - Last online on Roblox</span>
+                        </div>
+                    </div>
+                    <p class="case-description">
+                        Alex Chen vanished without a trace while playing Roblox. Their avatar was last seen at coordinates (404, 404) on an unregistered server. Police have found no digital trace of their activity after 11:47 PM on August 15th.
+                    </p>
+                    <div class="clue-box">
+                        <h3>⚠️ Known Clues:</h3>
+                        <ul>
+                            <li>Last message: "Found the 404 zone"</li>
+                            <li>Friend reported seeing an unusual admin account</li>
+                            <li>Server logs corrupted between 11:30 PM - 12:15 AM</li>
+                            <li>Unknown symbol appears in chat: ⬟</li>
+                        </ul>
+                    </div>
+                </div>
+                <button class="btn-clue" onclick="toggleClues()">View More Clues</button>
+            </div>
+        </div>
+
+        <!-- Additional hidden clues -->
+        <div class="clues-panel" id="cluesPanel" style="display: none;">
+            <div class="clues-header">ARG Timeline & Clues</div>
+            <div class="clue-item">
+                <div class="clue-time">11:47 PM - August 15</div>
+                <div class="clue-text">Alex's last message: "The 404 zone is real. I'm going in."</div>
+            </div>
+            <div class="clue-item">
+                <div class="clue-time">11:52 PM - August 15</div>
+                <div class="clue-text">Best friend reports Alex is unreachable</div>
+            </div>
+            <div class="clue-item">
+                <div class="clue-time">12:03 AM - August 16</div>
+                <div class="clue-text">Server admin account (@CORRUPTED) appears, makes unusual request</div>
+            </div>
+            <div class="clue-item">
+                <div class="clue-time">7:34 AM - August 16</div>
+                <div class="clue-text">Parents report Alex missing, police investigation begins</div>
+            </div>
+            <div class="clue-item">
+                <div class="clue-time">Evidence Found</div>
+                <div class="clue-text code-text">Server Hash: 3f4a8c2b1e9d7f6a</div>
+            </div>
+            <div class="clue-item">
+                <div class="clue-text code-text">Cipher: ⬟⬟⬟ RBLX_VOID_404 ⬟⬟⬟</div>
+            </div>
+        </div>
+
+        <!-- Footer with subtle clues -->
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2026 Roblox Corporation. | Have you seen this user?</p>
+                <p class="footer-clue">Email any information to: investigate.404@example.com</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
